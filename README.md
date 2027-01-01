@@ -1,1 +1,1 @@
-<a href="https://mtechnic.me"><img src="https://about-beznos.mark-vibbix.workers.dev/about-beznos.svg" width="571" alt="About BeznOS: Mark Beznos, platform software engineer in Boston, MA"></a>
+<a href="https://mtechnic.me"><picture><source media="(min-resolution: 1.4dppx) and (max-resolution: 1.6dppx)" srcset="https://about-beznos.mark-vibbix.workers.dev/about-beznos-150.svg"><img src="https://about-beznos.mark-vibbix.workers.dev/about-beznos.svg" alt="About BeznOS: Mark Beznos, platform software engineer in Boston, MA"></picture></a>
